@@ -1,0 +1,63 @@
+
+Designed by;
+LULENTI FROBISHER  VU-BSF-2607-1233-DAY
+AKORAGYE SAMUEL  VU-BIT-2607-4447-DAY
+
+
+
+START
+    DECLARE CONSTANTS for band limits, indoor/outdoor rates, and overtime rates
+    PRINT Program Name, Client Name ("A Small Events Company"), and "Group 42"
+
+    PROMPT "Enter venue type (1 = indoor, 2 = outdoor): "
+    READ venue type
+    IF venue type is not an integer OR (venue type != 1 AND venue type != 2) THEN
+        PRINT "Rejected: Venue type must be 1 (indoor) or 2 (outdoor). No slip is printed."
+        STOP
+    ENDIF
+
+    PROMPT "Enter hours booked (1 to 12): "
+    READ hours booked
+    IF hours booked is not an integer OR hours booked < 1 OR hours booked > 12 THEN
+        PRINT "Rejected: Hours booked must be a whole number from 1 to 12. No slip is printed."
+        STOP
+    ENDIF
+
+    PROMPT "Enter hours actually used (1 to 18): "
+    READ hours used
+    IF hours used is not an integer OR hours used < 1 OR hours used > 18 THEN
+        PRINT "Rejected: Hours actually used must be a whole number from 1 to 18. No slip is printed."
+        STOP
+    ENDIF
+
+    IF venue type == 1 THEN
+        SET overtime rate = 60000
+        IF hours booked <= 4 THEN
+            SET hire price = 300000
+        ELSE IF hours booked <= 8 THEN
+            SET hire price = 500000
+        ELSE
+            SET hire price = 700000
+        ENDIF
+    ELSE
+        SET overtime rate = 90000
+        IF hours booked <= 4 THEN
+            SET hire price = 450000
+        ELSE IF hours booked <= 8 THEN
+            SET hire price = 750000
+        ELSE
+            SET hire price = 1000000
+        ENDIF
+    ENDIF
+
+    IF hours used > hours booked THEN
+        SET overtime hours = hours used - hours booked
+    ELSE
+        SET overtime hours = 0
+    ENDIF
+
+    SET overtime charge = overtime hours * overtime rate
+    SET total charge = hire price + overtime charge
+
+    PRINT Formatted Receipt with all details and aligned UGX amounts
+STOP
