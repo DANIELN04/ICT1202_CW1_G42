@@ -1,0 +1,22 @@
+Designed by;
+KIRIGEYA ROGERS   VU-BIT-2607-2320-DAY
+KIBIRIGE ETHAN DEON  VU-BIT-2607-4779-DAY
+
+
+
+
+Input.
+venue type (1 or 2)
+hours booked (1–12)
+hours used (1–18)
+
+Process.
+1. Validate that all 3 inputs are integers within valid ranges.
+2. Determine hire price and overtime rate using venue type and hours booked band.
+3. If hours used > hours booked, calculate overtime hours = hours used - hours booked; else 0.
+4. Calculate overtime charge = overtime hours * overtime rate.
+5. Calculate total = hire price + overtime charge.
+
+Output.
+Valid: Formatted receipt showing venue type, booked/used hours, hire price, overtime hours, overtime charge, and total in UGX.
+Invalid: Error message naming the invalid input (no slip printed).
