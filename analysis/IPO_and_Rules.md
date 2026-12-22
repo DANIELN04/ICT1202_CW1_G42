@@ -11,7 +11,7 @@
 ## Session 5 - Hire bands
 ### IPO
 - Input: booked (hours booked)
-- Process: Check which band booked fallsin
+- Process: Check which band booked falls in
 - Output: hire or Rejected
 
 ### Rules
