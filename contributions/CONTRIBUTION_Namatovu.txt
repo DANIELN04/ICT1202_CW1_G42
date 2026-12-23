@@ -1,0 +1,8 @@
+Name:          Namatovu Yvonne
+Reg. number:   VU-BBC-2607-4459-DAY
+Role:          Coder and Tester
+
+What I produced:
+- Indoor/outdoor pricing bands, overtime calculation, and client extensions in C (cw1_g42.c)
+- Personal test row execution and screenshot evidence for Test Row 7 (row7_Namatovu.png)
+
