@@ -1,3 +1,7 @@
-  Name:       Kibirige Ethan Deon
-  Reg number: VU-BIT-2607-4779-DAY
-  Role:        Problem Analyst, Documenter and Test Row 3 (row3_Kibirige.png)
+Name:          Kibirige Ethan Deon
+Reg. number:   VU-BIT-2607-4779-DAY
+Role:          Problem Analyst, Documenter and Tester
+
+What I produced:
+- Input-Process-Output (IPO) table
+- Personal test row execution and screenshot evidence for Test Row 3 (row3_Kibirige.png)
