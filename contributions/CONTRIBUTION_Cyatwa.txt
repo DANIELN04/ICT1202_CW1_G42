@@ -1,0 +1,8 @@
+Name:          Cyatwa Taslim
+Reg. number:   VU-BCS-2607-5539-DAY
+Role:          Coder and Tester
+
+What I produced:
+- Aligned UGX receipt formatting and early-finish no-refund logic in C (cw1_g42.c)
+- Personal test row execution and screenshot evidence for Test Row 10 (row10_Cyatwa.png)
+
