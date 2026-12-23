@@ -1,0 +1,8 @@
+Name:          Murungi Pascal
+Reg. number:   VU-DIT-2607-0503-DAY
+Role:          Flowchart Designer and Tester
+
+What I produced:
+- Flowchart layout and decision-branch formatting for Case 42  (flowchart.pdf)
+- Personal test row execution and screenshot evidence for Test Row 2 (row2_Murungi.png)
+
