@@ -1,0 +1,11 @@
+Name:          Nkoyoyo Daniel
+Reg. number:   VU-BIT-2607-4171-DAY
+Role:          Group Leader, Repository Manager and Tester
+Role:          Coder and Tester
+
+
+What I produced:
+- Public GitHub repository setup (ICT1202-CW1-G42), collaborator management, cw1-final tagging, and final ZIP packaging
+- Named constants, startup banner, and input validation checks in C (cw1_g42.c) for Case 42
+- Personal test row execution and screenshot evidence for Test Row 0 (row0_Nkoyoyo.png)
+
