@@ -1,0 +1,7 @@
+Name:          Namuyiga Ritah
+Reg. number:   VU-BAE-2607-5575-DAY
+Role:          Flowchart Designer and Tester
+
+What I produced:
+- Program flowchart diagram mapping overtime calculation, no-refund checks, and receipt output (flowchart.pdf)
+- Personal test row execution and screenshot evidence for Test Row 4 (row4_Namuyiga.png)
