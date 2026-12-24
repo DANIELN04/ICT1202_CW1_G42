@@ -1,0 +1,7 @@
+Name:          Luwandagga Dissan
+Reg. number:   VU-DIT-2607-3169
+Role:          Flowchart Designer and Tester
+
+What I produced:
+- Verified the program flowchart against Case 42 rules and boundary conditions (design/flowchart.pdf)
+- Personal test row execution and screenshot evidence for Test Row 5 (row5_Luwandaga.png.png)
