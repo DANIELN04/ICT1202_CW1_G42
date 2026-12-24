@@ -1,0 +1,11 @@
+Name:          Realn S Ntale
+Reg. number:   VU-BIT-2607-2771-DAY
+Role:          Source Code (SRC) Developer
+Role:          Coder
+
+What I produced:
+- Implemented automatic discount calculation for qualifying bookings.
+- Added message advising consumer to keep the receipt.
+- Enhanced the receipt by displaying the discount and final payable amount.
+- Added a customer notification for bookings that qualify for the discount.
+- Tested the enhancement to ensure the program still executes correctly.
