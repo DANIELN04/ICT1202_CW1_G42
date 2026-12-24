@@ -1,0 +1,10 @@
+Name:           Realn S Ntale
+Reg. number:    VU-BIT-2607-2771-DAY
+Role:           Coder
+
+What I produced:
+
+- Implemented pricing calculation enhancements in the src module.
+- Added message advising consumer to keep the receipt.
+- Verified that the pricing calculations remain correct after the enhancement.
+- Tested the updated calculations with valid program inputs.
