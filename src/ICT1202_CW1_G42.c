@@ -36,7 +36,8 @@ int main(void)
     int overtime_hours = 0;
     int overtime_charge = 0;
     int total_charge = 0;
-
+    int discount = 0;
+    int final_amount = 0;
     printf("====================================================\n");
     printf("   SOUND SYSTEM HIRE CALCULATOR\n");
     printf("   Client: Small Events Company | Day Group 42      \n");
@@ -134,7 +135,8 @@ int main(void)
     printf("----------------------------------------------------\n");
     printf("%-28s %18d UGX\n", "TOTAL PAYABLE:", total_charge);
     printf("----------------------------------------------------\n");
-
+    printf("%-28s %18d UGX\n", "Discount:", discount);
+    printf("%-28s %18d UGX\n", "FINAL AMOUNT:", final_amount);
     if (hours_used < hours_booked)
 	 {
         printf("Note: Returned %d hr(s) early (no refund applies).\n", hours_booked - hours_used);
@@ -149,7 +151,11 @@ int main(void)
     }
     printf("Effective average rate: %d UGX per hour used.\n", avg_hourly_cost);
     printf("----------------------------------------------------\n");
-
+    if (discount > 0)
+    {
+    printf("\nCongratulations! You qualified for our 5%% large booking discount.\n");
+    }   
     return 0;
-}
+    }
 
+    printf("\nCustomer Reminder: Keep this receipt for future reference.\n");
