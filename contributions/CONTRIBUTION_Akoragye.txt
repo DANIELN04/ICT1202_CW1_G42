@@ -1,0 +1,8 @@
+Name:          Akoragye Samuel
+Reg. number:   VU-BIT-2607-4447-DAY
+Role:          Pseudocode Writer and Tester
+
+What I produced:
+- Input-Process-Output table and pseudocode boundary logic verification for Case 42 (pseudocode.txt)
+- Personal test row execution and screenshot evidence for Test Row 8 (row8_Akoragye.png)
+
